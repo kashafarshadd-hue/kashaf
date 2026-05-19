@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+<nav>
+  <a href="#home" class="logo">
+    <div class="logo-icon">⚡</div>
+    <div class="logo-text">SPARK<br><span>ELECTRICIAN</span></div>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="tel:+923001234567" class="nav-cta">📞 Call Now</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-left">
+    <div class="hero-badge">⚡ Available 24/7 in Karachi</div>
+    <h1>Electric Problems?<br>We Fix <span class="yellow">Fast.</span> ⚡</h1>
+    <p class="hero-sub">24/7 Electrician Services in Karachi</p>
+    <div class="hero-pills">
+      <span class="hero-pill">Safe Wiring</span>
+      <span class="hero-pill">Fast Repair</span>
+      <span class="hero-pill">Trusted Service</span>
+    </div>
+    <div class="hero-buttons">
+      <a href="tel:+923001234567" class="btn-primary">📞 Call Now</a>
+      <a href="#testimonials" class="btn-outline">💬 Get Free Quote</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-num">24/7</div>
+        <div class="hero-stat-label">Emergency<br>Service</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">5+</div>
+        <div class="hero-stat-label">Years of<br>Experience</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">500+</div>
+        <div class="hero-stat-label">Projects<br>Completed</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">100%</div>
+        <div class="hero-stat-label">Customer<br>Satisfaction</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-img-bg"></div>
+    <img class="hero-electrician-img"
+      src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800&q=80"
+      alt="Electrician working"
+      onerror="this.style.display='none'">
+    <div class="emergency-badge">
+      <span>EMERGENCY<br>SERVICE</span>
+      <span class="big">24/7</span>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item">
+    <div class="trust-icon">⏰</div>
+    <div class="trust-label">24/7 Emergency Service<small>Always available</small></div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">🏅</div>
+    <div class="trust-label">Certified & Experienced<small>5+ years expertise</small></div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">👤</div>
+    <div class="trust-label">100% Customer Satisfaction<small>500+ happy clients</small></div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">💰</div>
+    <div class="trust-label">Affordable Prices<small>No hidden charges</small></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-header center">
+    <div class="section-tag">⚡ What We Do</div>
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-sub">We provide all kinds of electrical solutions for homes and businesses in Karachi.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon">⚡</div>
+      <div class="service-title">Wiring & Rewiring</div>
+      <p class="service-desc">Complete electrical wiring solutions for new constructions and rewiring of old, faulty systems to ensure safety and reliability.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">💡</div>
+      <div class="service-title">LED & Light Installation</div>
+      <p class="service-desc">Energy-efficient LED lighting installation for homes, offices, and commercial spaces. Reduce electricity bills significantly.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">🔌</div>
+      <div class="service-title">Short Circuit Repair</div>
+      <p class="service-desc">Quick and safe diagnosis and repair of short circuits, tripping breakers, and electrical faults before they cause damage.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">🏠</div>
+      <div class="service-title">Home Electrical Maintenance</div>
+      <p class="service-desc">Regular maintenance checks to keep your home's electrical system running safely, preventing costly breakdowns.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">🏢</div>
+      <div class="service-title">Office Electrical Setup</div>
+      <p class="service-desc">Full electrical setup for offices and commercial spaces — from wiring to panel installation and UPS systems.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">🛠️</div>
+      <div class="service-title">Emergency Repair (24/7)</div>
+      <p class="service-desc">Round-the-clock emergency electrical repairs. We're on call day and night to fix your urgent electrical problems fast.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-image-wrap reveal">
+    <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=700&q=80"
+      alt="Electrician at work"
+      onerror="this.style.background='var(--card)'; this.style.height='400px'">
+    <div class="about-image-overlay"></div>
+    <div class="about-stat-cards">
+      <div class="about-stat-card">
+        <div class="num">5+</div>
+        <div class="lbl">Years of Experience</div>
+      </div>
+      <div class="about-stat-card" style="background:var(--card); color:var(--white); border:1px solid var(--border);">
+        <div class="num" style="color:var(--yellow)">500+</div>
+        <div class="lbl" style="color:var(--gray)">Projects Completed</div>
+      </div>
+    </div>
+  </div>
+  <div class="reveal">
+    <div class="section-tag">🔧 Who We Are</div>
+    <h2 class="section-title">About Us</h2>
+    <ul class="about-checks">
+      <li>We are certified electricians with 5+ years experience</li>
+      <li>Providing safe and affordable electrical solutions</li>
+      <li>Customer satisfaction is our first priority</li>
+    </ul>
+    <p class="section-sub" style="margin-bottom:32px;">Our expert team is available 24/7 to solve your electrical problems quickly and safely. We serve all areas of Karachi with prompt, professional service.</p>
+    <a href="#contact" class="btn-primary">Learn More About Us ↗</a>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why">
+  <div class="section-header center">
+    <div class="section-tag">⭐ Our Edge</div>
+    <h2 class="section-title">Why Choose Us</h2>
+    <p class="section-sub">We ensure quality, safety & reliability on every job, big or small.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card reveal">
+      <span class="why-icon">⏰</span>
+      <div class="why-title">24/7 Availability</div>
+    </div>
+    <div class="why-card reveal">
+      <span class="why-icon">⚡</span>
+      <div class="why-title">Fast Response</div>
+    </div>
+    <div class="why-card reveal">
+      <span class="why-icon">🏷️</span>
+      <div class="why-title">Affordable Prices</div>
+    </div>
+    <div class="why-card reveal">
+      <span class="why-icon">👷</span>
+      <div class="why-title">Experienced Team</div>
+    </div>
+    <div class="why-card reveal">
+      <span class="why-icon">🛡️</span>
+      <div class="why-title">Safety Guaranteed</div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS + BOOKING -->
+<section id="testimonials">
+  <div class="testimonials-layout">
+    <div>
+      <div class="section-tag">💬 What Clients Say</div>
+      <h2 class="section-title" style="margin-bottom:36px;">Customer Reviews</h2>
+      <div class="reviews-list">
+        <div class="review-card active reveal">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Excellent service! Electrician came on time and fixed the issue professionally. Highly recommended!"</p>
+          <div class="review-author">— Ali Raza, Karachi</div>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Very professional team. They rewired our entire house within a day. Fair pricing and no mess left behind."</p>
+          <div class="review-author">— Sara Ahmed, DHA Karachi</div>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★☆</div>
+          <p class="review-text">"Called them at 2 AM for a tripped breaker, they arrived in 30 minutes. Real emergency service!"</p>
+          <div class="review-author">— Usman Khan, Gulshan-e-Iqbal</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="booking-section reveal">
+      <h3 class="booking-title">Book Your Service</h3>
+      <p class="booking-sub">Fill in the form and we'll get back to you within minutes.</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="Muhammad Ali">
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+92 300 1234567">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Select Service</label>
+          <select>
+            <option value="">Choose a service...</option>
+            <option>Wiring & Rewiring</option>
+            <option>LED & Light Installation</option>
+            <option>Short Circuit Repair</option>
+            <option>Home Electrical Maintenance</option>
+            <option>Office Electrical Setup</option>
+            <option>Emergency Repair (24/7)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Preferred Date</label>
+          <input type="date">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Description</label>
+        <textarea placeholder="Briefly describe your electrical issue..."></textarea>
+      </div>
+      <button class="btn-primary" onclick="handleBooking()" style="width:100%;justify-content:center;font-size:1.05rem;">⚡ Book Now</button>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-header center">
+    <div class="section-tag">📸 Our Work</div>
+    <h2 class="section-title">Our Work Speaks</h2>
+    <p class="section-sub">Before & after transformations from real projects across Karachi.</p>
+  </div>
+  <div class="projects-grid">
+    <div class="project-card reveal">
+      <div class="project-placeholder">
+        <span class="project-icon-big">🔌</span>
+        <span class="project-desc">Distribution Board Upgrade</span>
+      </div>
+      <div class="project-before-after">
+        <div class="project-label before">Before</div>
+        <div class="project-label after">After ✓</div>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-placeholder">
+        <span class="project-icon-big">💡</span>
+        <span class="project-desc">LED Lighting Installation</span>
+      </div>
+      <div class="project-before-after">
+        <div class="project-label before">Before</div>
+        <div class="project-label after">After ✓</div>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-placeholder">
+        <span class="project-icon-big">🏠</span>
+        <span class="project-desc">Full Home Rewiring</span>
+      </div>
+      <div class="project-before-after">
+        <div class="project-label before">Before</div>
+        <div class="project-label after">After ✓</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header">
+    <div class="section-tag">📍 Find Us</div>
+    <h2 class="section-title">Contact Us</h2>
+  </div>
+  <div class="contact-layout">
+    <div class="contact-info reveal">
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="contact-item-icon">📞</div>
+          <div>
+            <div class="contact-item-label">Click to Call</div>
+            <div class="contact-item-value"><a href="tel:+923001234567">+92 300 1234567</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">💬</div>
+          <div>
+            <div class="contact-item-label">WhatsApp Chat</div>
+            <div class="contact-item-value"><a href="https://wa.me/923001234567">Chat with us on WhatsApp</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">✉️</div>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-value"><a href="mailto:info@sparkelectrician.com">info@sparkelectrician.com</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">📍</div>
+          <div>
+            <div class="contact-item-label">Location</div>
+            <div class="contact-item-value">Karachi, Pakistan</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-embed reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d231844.08988!2d66.9940!3d24.8607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e06651d4bbf%3A0x9cf92f44555a0c23!2sKarachi%2C%20Karachi%20City%2C%20Sindh%2C%20Pakistan!5e0!3m2!1sen!2s!4v1620000000000!5m2!1sen!2s"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Karachi Map">
+      </iframe>
+    </div>
+
+    <div class="emergency-box reveal">
+      <div style="font-size:2rem;margin-bottom:12px;">⚡</div>
+      <h4>Emergency Service Available 24/7</h4>
+      <p>Don't worry! We are always here to help you with any electrical emergency.</p>
+      <a href="tel:+923001234567" class="btn-dark">📞 Call Emergency Line</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="logo">
+        <div class="logo-icon">⚡</div>
+        <div class="logo-text">SPARK<br><span>ELECTRICIAN</span></div>
+      </a>
+      <p>We provide safe, reliable and affordable electrical services in Karachi. Available 24/7 for all your electrical needs.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-btn" title="Facebook">📘</a>
+        <a href="https://wa.me/923001234567" class="social-btn" title="WhatsApp">💬</a>
+        <a href="#" class="social-btn" title="Instagram">📷</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Our Services</h5>
+      <ul class="footer-links">
+        <li><a href="#services">Wiring & Rewiring</a></li>
+        <li><a href="#services">LED Installation</a></li>
+        <li><a href="#services">Short Circuit Repair</a></li>
+        <li><a href="#services">Home Maintenance</a></li>
+        <li><a href="#services">Emergency Service</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Contact Info</h5>
+      <ul class="footer-links">
+        <li><a href="tel:+923001234567">📞 +92 300 1234567</a></li>
+        <li><a href="mailto:info@sparkelectrician.com">✉️ info@sparkelectrician.com</a></li>
+        <li><a href="#contact">📍 Karachi, Pakistan</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Spark Electrician | All Rights Reserved | Designed with ⚡ in Karachi</p>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/923001234567" class="whatsapp-btn" title="WhatsApp">💬</a>
+<button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+ <script src="script.js"></script>
+</body>
+</html>
